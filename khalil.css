@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #fff5e2;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at top, #60452e, transparent 65%),
+    #17110e;
+}
+
+.page {
+  max-width: 760px;
+  margin: auto;
+  padding: 35px 18px;
+  animation: appear 1s ease both;
+}
+
+.eyebrow {
+  color: #e8bf78;
+  font-size: 18px;
+}
+
+h1 {
+  font-size: clamp(32px, 7vw, 58px);
+  margin: 12px 0 30px;
+  text-shadow: 0 0 22px #a66e36;
+}
+
+.memory {
+  margin: 0 auto 30px;
+}
+
+.memory img {
+  display: block;
+  width: min(100%, 440px);
+  height: auto;
+  margin: auto;
+  padding: 7px;
+  background: #38271c;
+  border: 2px solid #e8bf78;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px #0008;
+}
+
+figcaption {
+  margin-top: 18px;
+  font-size: 20px;
+  line-height: 1.8;
+  color: #ead4ae;
+}
+
+.audio-panel {
+  padding: 24px 15px;
+  border: 1px solid #9c7847;
+  border-radius: 24px;
+  background: #2b2018;
+}
+
+button, a {
+  font: inherit;
+  cursor: pointer;
+}
+
+#play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 18px 28px;
+  border: 0;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #ffe2a6, #d9a14c);
+  color: #24190d;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#symbol {
+  font-size: 28px;
+}
+
+#restart {
+  display: block;
+  margin: 18px auto 0;
+  padding: 12px 20px;
+  border: 1px solid #d7ae68;
+  border-radius: 12px;
+  background: transparent;
+  color: #fff5e2;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#status {
+  min-height: 1.5em;
+  color: #ead4ae;
+  line-height: 1.6;
+}
+
+footer {
+  margin-top: 30px;
+}
+
+footer a {
+  display: inline-block;
+  color: #e8bf78;
+  text-decoration: none;
+  border: 1px solid #9c7847;
+  padding: 12px 20px;
+  border-radius: 12px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page { animation: none; }
+}

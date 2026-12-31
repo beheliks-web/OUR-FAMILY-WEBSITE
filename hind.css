@@ -1,0 +1,87 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f5fa, #f7faff);
+    color: #34566b;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 550px;
+    margin: auto;
+    padding: 45px 10px;
+}
+
+.flower {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 38px;
+    color: #397b98;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    color: #7895a5;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #b8d4df55;
+    margin-bottom: 22px;
+}
+
+.sound {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+audio {
+    width: 100%;
+    max-width: 350px;
+}
+
+.prayer {
+    background: #dceff5;
+    padding: 22px;
+    border-radius: 15px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.back {
+    display: inline-block;
+    background: #397b98;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 12px;
+}
+
+footer {
+    margin-top: 30px;
+    color: #7895a5;
+}

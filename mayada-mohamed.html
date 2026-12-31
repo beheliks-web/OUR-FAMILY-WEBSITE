@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>فولة وانقسمت نصفين | محمد وسيف</title>
+  <link rel="stylesheet" href="mayada-mohamed.css">
+  <script src="mayada-mohamed.js" defer></script>
+</head>
+<body>
+  <section id="entrance">
+    <button id="peanut" type="button" aria-label="افتح الفولة السودانية">
+      <svg viewBox="0 0 300 600" aria-hidden="true">
+        <defs>
+          <linearGradient id="shell" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#ffe3a0"/>
+            <stop offset=".45" stop-color="#ce9445"/>
+            <stop offset="1" stop-color="#80501f"/>
+          </linearGradient>
+          <pattern id="texture" width="24" height="30"
+                   patternUnits="userSpaceOnUse">
+            <path d="M0 0 L24 30 M24 0 L0 30"
+                  stroke="#70471e" stroke-width="3" opacity=".45"/>
+          </pattern>
+          <path id="outline" d="M150 10
+            C65 8 20 75 30 155
+            C35 220 95 245 85 300
+            C75 350 20 390 30 470
+            C38 550 85 590 150 590
+            C215 590 262 550 270 470
+            C280 390 225 350 215 300
+            C205 245 265 220 270 155
+            C280 75 235 8 150 10 Z"/>
+          <clipPath id="clip"><use href="#outline"/></clipPath>
+        </defs>
+        <use href="#outline" fill="url(#shell)"
+             stroke="#f5ce79" stroke-width="5"/>
+        <g clip-path="url(#clip)">
+          <rect width="300" height="600" fill="url(#texture)"/>
+          <path d="M150 12 Q125 150 150 300 T150 590"
+                fill="none" stroke="#75451d" stroke-width="8"/>
+        </g>
+      </svg>
+      <span class="open-label">اضغط لفتح الفولة</span>
+    </button>
+  </section>
+
+  <main id="content" hidden>
+    <h1>فولة وانقسمت نصفين</h1>
+    <h2>محمد  × سيف</h2>
+    <p>
+      إحنا اتربينا سوا من وإحنا صغيرين، نفس السن ونفس سنة
+      الميلاد ونفس السنة الدراسية. كبرنا ومعانا حكايات
+      وذكريات وضحك كتير، وكأننا فعلًا فولة وانقسمت نصفين.
+    </p>
+
+    <section class="gallery" aria-label="ست صور من ذكرياتنا">
+      <img src="IMG_20210318_184946_690.jpg" alt="الذكرى الأولى">
+      <img src="٢٠١٧١٢٠٥_١٧٠٨٢٨.jpg" alt="الذكرى الثانية">
+      <img src="WhatsApp Image 2026-12-23 at 2.50.46 PM (2).jpeg" alt="الذكرى الثالثة">
+      <img src="WhatsApp Image 2026-12-23 at 2.50.46 PM.jpeg" alt="الذكرى الرابعة">
+      <img src="WhatsApp Image 2026-12-23 at 2.50.46 PM (4).jpeg" alt="الذكرى الخامسة">
+      <img src="٢٠١٦١٠٠٣_٠٨٣٠٣٥.jpg" alt="الذكرى السادسة">
+    </section>
+
+    <h2>دعوة من القلب</h2>
+    <p>
+    اللهم احفظ محمد ووفّقه في دراسته، ويسّر له كل صعب، وارزقه فهمًا ينفعه وعلمًا يفتح له أبواب المستقبل. يا رب قوِّ عزيمته، وطمّن قلبه وقت الامتحان، واكتب له فرحة تليق بتعبه، وحقّق له من أمانيه ما فيه الخير.
+    </p>
+  </main>
+
+  <nav>
+    <a href="index.html">الصفحة الرئيسية</a>
+    <a href="mayada.html">صفحة خالتي ميادة</a>
+  </nav>
+  <button id="motion" type="button">إيقاف الحركة</button>
+</body>
+</html>

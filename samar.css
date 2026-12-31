@@ -1,0 +1,248 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #fff2df;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, #58336c 0%, transparent 48%),
+    radial-gradient(ellipse at 10% 60%, #292047 0%, transparent 45%),
+    linear-gradient(145deg, #09070d, #17101e, #08070b);
+  background-attachment: fixed;
+}
+
+.container {
+  width: min(92%, 950px);
+  margin: auto;
+  padding: 30px 0;
+}
+
+.hero {
+  position: relative;
+  padding: 35px 12px 45px;
+  overflow: hidden;
+}
+
+.eyebrow {
+  color: #d9b7ec;
+  letter-spacing: 2px;
+  font-size: 15px;
+}
+
+.royal-symbol {
+  font-size: 75px;
+  color: #f0c878;
+  text-shadow: 0 0 15px #d6a34c, 0 0 40px #d6a34c;
+  animation: royalFloat 3s ease-in-out infinite;
+}
+
+.hero h1 {
+  margin: 8px 0;
+  font-size: clamp(65px, 13vw, 110px);
+  color: #f5d38d;
+  text-shadow: 0 0 15px #c18a3d, 0 0 45px #a76b31;
+}
+
+.subtitle {
+  color: #f1d9ad;
+  font-size: clamp(20px, 4vw, 30px);
+}
+
+.intro {
+  color: #d9c7e7;
+  font-size: 18px;
+}
+
+.stars {
+  color: #f2d18c;
+  font-size: 25px;
+  letter-spacing: 15px;
+  margin: 15px 0;
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+.gold-line {
+  width: 130px;
+  height: 2px;
+  margin: 18px auto;
+  background: linear-gradient(90deg, transparent, #f2cd7c, transparent);
+  box-shadow: 0 0 12px #e4b95e;
+}
+
+.message {
+  position: relative;
+  padding: 35px 28px;
+  margin: 15px auto 45px;
+  border: 1px solid #bd9655;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #34233f, #17111f);
+  box-shadow: 0 0 30px #b88a4325, inset 0 0 25px #d9b36b12;
+}
+
+.section-icon {
+  color: #f2d18c;
+  font-size: 35px;
+}
+
+.message h2,
+.children h2 {
+  color: #f3d18c;
+  font-size: 29px;
+}
+
+.message p {
+  font-size: 20px;
+  line-height: 2.1;
+  margin: 15px auto;
+  max-width: 720px;
+}
+
+.signature {
+  color: #e8c783;
+  font-size: 17px;
+  margin-top: 25px;
+}
+
+.children {
+  padding: 20px 0;
+}
+
+.children-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.child-card {
+  min-height: 230px;
+  padding: 25px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  text-decoration: none;
+  color: #ffebc5;
+  border: 2px double #d8b36d;
+  border-radius: 100px 100px 20px 20px;
+  background: linear-gradient(160deg, #513263, #1b1226);
+  box-shadow: inset 0 0 25px #dcb66b18, 0 0 15px #000;
+  transition: transform .3s, box-shadow .3s;
+}
+
+.toqa {
+  background: linear-gradient(160deg, #344b6d, #151c30);
+}
+
+.moamen {
+  background: linear-gradient(160deg, #56402d, #20140e);
+}
+
+.child-card:hover,
+.child-card:focus-visible {
+  transform: translateY(-9px);
+  box-shadow: 0 0 28px #e0bd7550;
+}
+
+.child-symbol {
+  color: #f4d38e;
+  font-size: 40px;
+}
+
+.child-card strong {
+  font-size: 30px;
+}
+
+.child-card small {
+  color: #e9d9c0;
+  font-size: 15px;
+}
+
+footer {
+  margin: 45px 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 15px;
+  text-decoration: none;
+  color: #f3d18c;
+  background: #21162b;
+  border: 1px solid #bd9655;
+  border-radius: 25px;
+  padding: 13px 20px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #493064;
+}
+
+.footer-note {
+  width: 100%;
+  color: #d7b9e8;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+@keyframes royalFloat {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes glow {
+  from {
+    opacity: .65;
+    text-shadow: 0 0 5px #f1d18c;
+  }
+  to {
+    opacity: 1;
+    text-shadow: 0 0 20px #f1d18c;
+  }
+}
+
+.no-motion *,
+.no-motion *::before,
+.no-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .children-grid {
+    grid-template-columns: 1fr;
+    width: min(85%, 350px);
+    margin: 25px auto;
+  }
+
+  .child-card {
+    min-height: 175px;
+  }
+
+  .message {
+    padding: 25px 18px;
+  }
+
+  .message p {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #f5eee2;
+  background: radial-gradient(ellipse at top, #34405a, #0b1222 70%);
+}
+
+.page {
+  width: min(680px, 92%);
+  margin: auto;
+  padding: 60px 0 35px;
+  text-align: center;
+}
+
+.panel {
+  padding: clamp(22px, 5vw, 45px);
+  border: 1px solid #b99a5b;
+  border-radius: 26px;
+  background: linear-gradient(145deg, #293852, #111a2d);
+  box-shadow: 0 15px 40px #0005;
+}
+
+.ornament, h1, h2, .signature {
+  color: #f1d28e;
+}
+
+h1 {
+  font-size: clamp(32px, 6vw, 52px);
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 320px;
+  margin: 25px auto 0;
+}
+
+input, button {
+  width: 100%;
+  padding: 13px;
+  border-radius: 12px;
+  font: inherit;
+}
+
+input {
+  border: 1px solid #b99a5b;
+  background: #0b1222;
+  color: white;
+}
+
+button {
+  border: 0;
+  background: #e8c77e;
+  color: #111a2d;
+  cursor: pointer;
+}
+
+#error {
+  margin: 0;
+  color: #ffb8b8;
+}
+
+figure {
+  margin: 24px 0;
+  padding: 8px;
+  border: 1px solid #b99a5b;
+  border-radius: 18px;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.message {
+  line-height: 2.2;
+  font-size: 18px;
+}
+
+.signature {
+  font-weight: bold;
+}
+
+nav {
+  margin-top: 28px;
+}
+
+nav a {
+  display: inline-block;
+  padding: 12px 22px;
+  border: 1px solid #b99a5b;
+  border-radius: 30px;
+  color: #f1d28e;
+  text-decoration: none;
+}

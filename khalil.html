@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>إلى خالي محمد</title>
+  <link rel="stylesheet" href="khalil.css">
+  <script src="khalil.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="eyebrow">ذكرى من عيد ميلادي</p>
+      <h1>إلى خالي محمد</h1>
+    </header>
+
+    <figure class="memory">
+      <img src="٢٠١٥٠٤٠٣_١٨٠٤٢٥.jpg"
+           alt="هاني شايلني وأنا صغير في عيد ميلادي">
+      <figcaption>أنا وهاني في عيد ميلادي</figcaption>
+    </figure>
+
+    <section class="audio-panel" aria-label="الرسالة الصوتية">
+      <button id="play" type="button">
+        <span id="symbol" aria-hidden="true">▶</span>
+        <span id="playLabel">اسمع الرسالة</span>
+      </button>
+
+      <button id="restart" type="button" hidden>
+        ↻ اسمع من الأول
+      </button>
+
+      <p id="status" role="status"></p>
+      <audio id="voice" src="gradium-tts_ar_amr_lrCemPHxN_g.wav" preload="metadata"></audio>
+    </section>
+
+    <footer>
+      <a href="index.html">العودة للصفحة الرئيسية</a>
+    </footer>
+  </main>
+</body>
+</html>

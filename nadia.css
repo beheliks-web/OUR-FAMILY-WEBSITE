@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #f3e8d4;
+  font-family: Tahoma, Arial, sans-serif;
+  background-color: #111f2c;
+  background-image:
+    linear-gradient(#b88b5b12 1px, transparent 1px),
+    linear-gradient(90deg, #b88b5b12 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.office {
+  width: min(92%, 850px);
+  margin: 30px auto;
+  padding: clamp(18px, 5vw, 48px);
+  border: 1px solid #b88b5b;
+  background: #152635;
+  box-shadow: 0 16px 45px #0005;
+}
+
+.masthead {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.label, .number {
+  color: #d9ac78;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.seal {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  margin: 24px auto;
+  border: 5px double #d9ac78;
+  border-radius: 50%;
+  color: #d9ac78;
+  font-size: 48px;
+  animation: stamp 1s ease both;
+}
+
+h1 {
+  margin: 12px 0;
+  font-size: clamp(42px, 9vw, 76px);
+  color: #f6dfb8;
+}
+
+.title {
+  font-size: clamp(22px, 5vw, 34px);
+  color: #d9ac78;
+}
+
+.rule {
+  height: 5px;
+  border-block: 1px solid #b88b5b;
+  margin-top: 30px;
+}
+
+.ledger {
+  background: #f3e8d4;
+  color: #243544;
+  padding: clamp(16px, 4vw, 32px);
+  border-right: 7px solid #b88b5b;
+}
+
+.ledger h2 {
+  margin-top: 0;
+}
+
+dl {
+  margin: 0;
+}
+
+dl div {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid #b9aa92;
+  line-height: 1.8;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin: 0;
+}
+
+.chapter {
+  margin: 36px 0;
+  padding-right: 20px;
+  border-right: 2px solid #b88b5b;
+}
+
+.number {
+  margin: 0;
+  font-size: 22px;
+}
+
+h2 {
+  color: #d9ac78;
+}
+
+.ledger h2 {
+  color: #243544;
+}
+
+.chapter p:not(.number), .letter p {
+  font-size: clamp(18px, 4vw, 22px);
+  line-height: 2;
+}
+
+.letter {
+  padding: 24px;
+  border: 4px double #b88b5b;
+  background: #203443;
+}
+
+.signature {
+  color: #d9ac78;
+  font-weight: bold;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+button, footer a {
+  font: inherit;
+  padding: 12px 18px;
+  border: 1px solid #d9ac78;
+  background: transparent;
+  color: #f3e8d4;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+footer a {
+  background: #d9ac78;
+  color: #152635;
+}
+
+@keyframes stamp {
+  from { opacity: 0; transform: scale(1.2); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.paused .seal {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seal { animation: none; }
+}

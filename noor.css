@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080d1c;
+  color: #fff;
+  font-family: Tahoma, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* البوابة */
+.portal-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle, #172c55, #080d1c 70%);
+  transition: opacity 1s ease;
+}
+
+.portal-screen.opened {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.portal-frame {
+  position: relative;
+  width: min(90%, 650px);
+  height: 430px;
+  border: 3px solid #d9b75b;
+  border-radius: 180px 180px 15px 15px;
+  overflow: hidden;
+  box-shadow:
+    0 0 25px #d9b75b,
+    0 0 80px #3868b9;
+  background: linear-gradient(135deg, #142b50, #090e20);
+}
+
+/* البابان */
+.portal-door {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(135deg, #1e3b68, #080d1c);
+  border: 2px solid #d9b75b;
+  transition: transform 1.8s ease;
+}
+
+.left-door {
+  right: 0;
+  transform-origin: right;
+}
+
+.right-door {
+  left: 0;
+  transform-origin: left;
+}
+
+.portal-screen.opened .left-door {
+  transform: perspective(700px) rotateY(100deg);
+}
+
+.portal-screen.opened .right-door {
+  transform: perspective(700px) rotateY(-100deg);
+}
+
+/* الكلام والزر */
+.portal-content {
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  gap: 18px;
+}
+
+.portal-symbol {
+  color: #ffe49a;
+  font-size: 45px;
+  text-shadow: 0 0 20px #e5bd61;
+}
+
+.small-title {
+  color: #e7c879;
+  letter-spacing: 2px;
+}
+
+.portal-content h1 {
+  color: #ffe4a0;
+  font-size: 48px;
+  text-shadow: 0 0 20px #d9b75b;
+}
+
+.portal-description {
+  line-height: 1.8;
+}
+
+button {
+  border: 1px solid #ffe4a0;
+  background: linear-gradient(135deg, #d9b75b, #8b6420);
+  color: #101522;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 25px #e6c46e;
+}
+
+/* المحتوى */
+#mainContent {
+  min-height: 100vh;
+  padding: 25px 15px;
+  animation: appear 1.2s ease;
+}
+
+#mainContent[hidden] {
+  display: none;
+}
+
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 90px 15px 60px;
+  overflow: hidden;
+}
+
+.hero h1 {
+  font-size: 65px;
+  color: #f2d27e;
+  margin: 20px 0;
+  text-shadow: 0 0 25px #c99d3c;
+}
+
+.hero p {
+  line-height: 1.9;
+}
+
+.hero-glow {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  background: #315caa;
+  filter: blur(100px);
+  opacity: 0.35;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.content-card,
+.photo-card {
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 30px;
+  text-align: center;
+  border: 1px solid #a98a43;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #172440, #0c1325);
+  box-shadow: 0 10px 30px #0008;
+}
+
+.content-card h2,
+.photo-card h2 {
+  color: #f2d27e;
+  margin-bottom: 18px;
+}
+
+.content-card p,
+.photo-card p {
+  line-height: 2.2;
+  color: #e4e8f2;
+}
+
+.photo-card img {
+  display: block;
+  width: min(100%, 350px);
+  height: 350px;
+  object-fit: cover;
+  margin: 20px auto;
+  border: 3px solid #d9b75b;
+  border-radius: 18px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 10px;
+  line-height: 2.5;
+  color: #e7c879;
+}
+
+footer a {
+  color: #fff0bb;
+  text-decoration: none;
+  border-bottom: 1px solid #d9b75b;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .portal-frame {
+    height: 390px;
+  }
+
+  .portal-content h1 {
+    font-size: 38px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .content-card,
+  .photo-card {
+    padding: 22px 16px;
+  }
+
+  .photo-card img {
+    height: 280px;
+  }
+}

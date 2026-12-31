@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #10172e;
+  color: #fff3e4;
+  text-align: center;
+}
+
+body.locked {
+  overflow: hidden;
+}
+
+.gate {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow: hidden;
+  perspective: 1200px;
+  background: #080c1b;
+}
+
+.door {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  border: 5px double #d9b46b;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      transparent 0 28px,
+      #d9b46b18 29px 31px
+    ),
+    linear-gradient(135deg, #263453, #10172e);
+  transition: transform 1.5s ease-in-out;
+}
+
+.right {
+  right: 0;
+  transform-origin: right center;
+}
+
+.left {
+  left: 0;
+  transform-origin: left center;
+}
+
+.heart {
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(270px, 76vw);
+  height: 230px;
+  border: 0;
+  background: linear-gradient(145deg, #f7c4d5, #b44c78);
+  color: #401a31;
+  cursor: pointer;
+  clip-path: polygon(
+    50% 100%, 8% 55%, 0 36%, 3% 19%,
+    15% 7%, 32% 5%, 50% 20%,
+    68% 5%, 85% 7%, 97% 19%, 100% 36%,
+    92% 55%
+  );
+  font: bold clamp(22px, 6vw, 32px) Tahoma, Arial, sans-serif;
+  line-height: 1.6;
+  padding: 0 0 25px;
+  transition: opacity .5s;
+}
+
+.hint {
+  position: absolute;
+  top: calc(46% + 125px);
+  width: 100%;
+  color: #f0d49b;
+  font-size: 15px;
+  transition: opacity .5s;
+}
+
+.gate.open .right {
+  transform: rotateY(100deg);
+}
+
+.gate.open .left {
+  transform: rotateY(-100deg);
+}
+
+.gate.open .heart,
+.gate.open .hint {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#mamaPage {
+  width: min(90%, 850px);
+  margin: auto;
+  padding: 45px 0;
+  animation: appear 1s ease both;
+}
+
+.hero {
+  padding: 40px 10px;
+}
+
+h1 {
+  font-size: clamp(42px, 9vw, 76px);
+  color: #f1cb82;
+  text-shadow: 0 0 25px #d9b46b55;
+  margin: 12px 0;
+}
+
+.ornament,
+.gold {
+  color: #e9bd72;
+}
+
+.card {
+  margin: 24px 0;
+  padding: 28px 20px;
+  border: 1px solid #b99157;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #26304c, #19213b);
+  box-shadow: 0 12px 35px #0003;
+}
+
+h2 {
+  color: #efb9cc;
+  margin-top: 0;
+}
+
+.card p {
+  font-size: clamp(18px, 4vw, 23px);
+  line-height: 2.2;
+}
+
+.poetry {
+  border: 3px double #d9b46b;
+}
+
+.back {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 30px;
+  background: #e9bd72;
+  color: #10172e;
+  text-decoration: none;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}

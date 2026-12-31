@@ -1,0 +1,662 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Amiri:wght@400;700&display=swap');
+
+:root {
+    --gold: #e7bd68;
+    --gold-light: #ffe5a5;
+    --blue: #168cff;
+    --green: #00c99a;
+    --red: #ff4e67;
+    --background: #080b16;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: 'Cairo', sans-serif;
+    overflow-x: hidden;
+}
+
+/* الخلفية */
+
+.background-effects {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+    background:
+        radial-gradient(ellipse at 50% 10%, #142443 0%, transparent 55%),
+        linear-gradient(180deg, #080b16, #0c1325 55%, #080b16);
+}
+
+.glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: .22;
+    animation: glowMove 10s ease-in-out infinite alternate;
+}
+
+.glow-one {
+    width: 300px;
+    height: 300px;
+    background: #087dff;
+    top: 10%;
+    right: -100px;
+}
+
+.glow-two {
+    width: 350px;
+    height: 350px;
+    background: #008e69;
+    bottom: 10%;
+    left: -150px;
+    animation-delay: 2s;
+}
+
+.glow-three {
+    width: 250px;
+    height: 250px;
+    background: #9b5913;
+    top: 55%;
+    right: 40%;
+    animation-delay: 4s;
+}
+
+@keyframes glowMove {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(50px, -40px);
+    }
+}
+
+/* النجوم */
+
+#stars {
+    position: absolute;
+    inset: 0;
+}
+
+.star {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 8px white;
+    animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+    from {
+        opacity: .2;
+        transform: scale(.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+
+/* الشريط العلوي */
+
+.top-bar {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #d5aa5a55;
+    background: #080b16d9;
+    backdrop-filter: blur(15px);
+    position: relative;
+    z-index: 5;
+}
+
+.home-link {
+    color: var(--gold-light);
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.home-link span {
+    font-size: 25px;
+    margin-left: 8px;
+}
+
+.home-link:hover {
+    color: white;
+}
+
+.brand {
+    color: var(--gold);
+    font-size: 19px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.brand-symbol {
+    color: white;
+    margin-left: 7px;
+}
+
+.top-label {
+    color: #c6cbd7;
+    font-size: 13px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #00e7a2;
+    box-shadow: 0 0 10px #00e7a2;
+    margin-left: 7px;
+}
+
+/* مقدمة الصفحة */
+
+.hero {
+    min-height: 650px;
+    padding: 65px 20px 55px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.royal-line {
+    width: min(500px, 85%);
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    box-shadow: 0 0 15px var(--gold);
+    margin-bottom: 30px;
+    animation: lineGlow 3s infinite alternate;
+}
+
+@keyframes lineGlow {
+    to {
+        box-shadow: 0 0 25px var(--gold);
+        width: min(650px, 95%);
+    }
+}
+
+.bismillah {
+    color: var(--gold-light);
+    font-family: 'Amiri', serif;
+    font-size: clamp(24px, 4vw, 37px);
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px #e7bd6866;
+}
+
+.crown {
+    color: var(--gold);
+    font-size: 45px;
+    text-shadow: 0 0 20px #ffbd4c;
+    animation: crownFloat 3s ease-in-out infinite;
+}
+
+@keyframes crownFloat {
+    50% {
+        transform: translateY(-8px) rotate(3deg);
+    }
+}
+
+.main-title {
+    font-size: clamp(48px, 8vw, 90px);
+    font-weight: 900;
+    color: transparent;
+    background: linear-gradient(
+        120deg,
+        #fff2c4,
+        #dca747,
+        #fff5d6,
+        #bd8530
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-shadow: 0 0 35px #d8a84933;
+    animation: titleEnter 1.4s ease both;
+}
+
+@keyframes titleEnter {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+.family-name {
+    color: var(--gold);
+    font-size: clamp(19px, 3vw, 28px);
+    font-weight: 800;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+.hero-subtitle {
+    color: #d9dfeb;
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+.hero-description {
+    max-width: 750px;
+    margin-top: 30px;
+    line-height: 2.2;
+    color: #bfc9d9;
+    font-size: 15px;
+}
+
+.pride-text {
+    color: var(--gold-light);
+    font-weight: 700;
+}
+
+.scroll-indicator {
+    margin-top: 40px;
+    color: #d7c18f;
+    font-size: 13px;
+    animation: float 2s infinite ease-in-out;
+}
+
+.scroll-arrow {
+    font-size: 27px;
+    margin-top: 4px;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+/* قسم البطاقات */
+
+.family-section {
+    padding: 65px 6% 100px;
+    position: relative;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-small-title {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-top: 10px;
+    color: white;
+}
+
+.section-heading p {
+    color: #aeb8c9;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.heading-line {
+    width: 100px;
+    height: 2px;
+    background: var(--gold);
+    margin: 20px auto 0;
+    box-shadow: 0 0 12px var(--gold);
+}
+
+/* شبكة البطاقات */
+
+.family-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.family-card {
+    min-height: 260px;
+    padding: 30px 20px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #172238,
+        #0c1220
+    );
+
+    border: 1px solid #d8ae6a77;
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px #00000055,
+        inset 0 0 20px #ffffff05;
+
+    transition: transform .4s, box-shadow .4s, border-color .4s;
+}
+
+.family-card::before {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -100%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        120deg,
+        transparent 45%,
+        #ffffff13 50%,
+        transparent 55%
+    );
+    transition: .8s;
+}
+
+.family-card:hover::before {
+    top: 100%;
+    left: 100%;
+}
+
+.family-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold-light);
+    box-shadow:
+        0 15px 40px #00000088,
+        0 0 25px #dca74744;
+}
+
+.card-number {
+    position: absolute;
+    top: 13px;
+    right: 18px;
+    color: #ffffff55;
+    font-size: 13px;
+}
+
+.card-icon {
+    font-size: 42px;
+    margin: 12px 0;
+    filter: drop-shadow(0 0 10px #ffffff44);
+    transition: .4s;
+}
+
+.family-card:hover .card-icon {
+    transform: scale(1.2) rotate(5deg);
+}
+
+.family-card h3 {
+    font-size: 25px;
+    font-weight: 900;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+}
+
+.family-card p {
+    color: #b9c4d6;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.enter-button {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    padding: 8px 25px;
+    color: var(--gold-light);
+    font-size: 13px;
+    transition: .3s;
+}
+
+.family-card:hover .enter-button {
+    color: #111;
+    background: var(--gold);
+    box-shadow: 0 0 20px #e7bd6877;
+}
+
+/* ألوان البطاقات */
+
+.card-blue {
+    border-top: 3px solid #168cff;
+}
+
+.card-green {
+    border-top: 3px solid #00c99a;
+}
+
+.card-red {
+    border-top: 3px solid #ff4e67;
+}
+
+.card-purple {
+    border-top: 3px solid #b17aff;
+}
+
+.card-gold {
+    border-top: 3px solid #e7bd68;
+}
+
+.card-cyan {
+    border-top: 3px solid #31d6e7;
+}
+
+.card-pink {
+    border-top: 3px solid #ff77ba;
+}
+
+/* رسالة الفخر */
+
+.pride-section {
+    max-width: 950px;
+    margin: 20px auto 100px;
+    padding: 65px 30px;
+    text-align: center;
+    border: 1px solid #d6aa5c66;
+    border-radius: 25px;
+    background: linear-gradient(130deg, #101b30, #10101c);
+    box-shadow: 0 0 45px #dca74711;
+    position: relative;
+}
+
+.pride-decoration {
+    font-size: 30px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.pride-small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.pride-section h2 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 15px 0;
+    color: var(--gold-light);
+}
+
+.pride-section p {
+    color: #c3ccda;
+    line-height: 2.2;
+    max-width: 700px;
+    margin: auto;
+    font-size: 15px;
+}
+
+.pride-signature {
+    color: var(--gold);
+    font-size: 23px;
+    font-weight: 900;
+    margin-top: 30px;
+}
+
+/* التذييل */
+
+.footer {
+    padding: 40px 20px 25px;
+    text-align: center;
+    background: #050710;
+    border-top: 1px solid #d8ae6a55;
+}
+
+.footer-line {
+    width: 150px;
+    height: 2px;
+    margin: 0 auto 25px;
+    background: var(--gold);
+    box-shadow: 0 0 15px var(--gold);
+}
+
+.footer-quote {
+    color: var(--gold-light);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.footer-brand {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-style: italic;
+    font-weight: 900;
+    margin-top: 15px;
+    text-shadow: 0 0 20px #d8a84966;
+}
+
+.footer-credit {
+    color: #8e9aaf;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 25px;
+    border: 1px solid var(--gold);
+    border-radius: 25px;
+    color: var(--gold-light);
+    text-decoration: none;
+    transition: .3s;
+}
+
+.back-home:hover {
+    background: var(--gold);
+    color: #111;
+}
+
+.copyright {
+    margin-top: 30px;
+    color: #647086;
+    font-size: 11px;
+}
+
+/* ظهور العناصر عند النزول */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(45px);
+    filter: blur(5px);
+    transition: opacity .9s, transform .9s, filter .9s;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+}
+
+/* الموبايل */
+
+@media (max-width: 650px) {
+
+    .top-bar {
+        padding: 12px 4%;
+        min-height: 65px;
+    }
+
+    .brand {
+        font-size: 15px;
+    }
+
+    .top-label {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 590px;
+        padding-top: 60px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .family-section {
+        padding: 45px 5%;
+    }
+
+    .family-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .family-card {
+        min-height: 230px;
+    }
+
+    .pride-section {
+        margin: 15px 5% 70px;
+        padding: 45px 20px;
+    }
+
+    .footer-quote {
+        font-size: 17px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

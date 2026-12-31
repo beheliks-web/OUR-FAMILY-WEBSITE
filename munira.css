@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #fce4ec, #eadcf8, #fff0e6);
+    min-height: 100vh;
+    color: #493044;
+    text-align: center;
+}
+
+.page {
+    width: 90%;
+    max-width: 650px;
+    margin: auto;
+    padding: 45px 15px;
+}
+
+.heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 38px;
+    color: #a83268;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 21px;
+    color: #806080;
+    margin-bottom: 35px;
+}
+
+.message-card,
+.love-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 25px;
+    padding: 30px 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(120, 60, 100, 0.13);
+    border: 1px solid #f4c9dc;
+}
+
+.icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #a83268;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+button,
+.back-button {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 12px auto;
+    padding: 16px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #d94d91, #a83268);
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+button:hover,
+.back-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(168, 50, 104, 0.25);
+}
+
+.stop {
+    background: #756078;
+}
+
+.love-card {
+    background: linear-gradient(135deg, #fff, #fff0f6);
+}
+
+.back-button {
+    background: #60466b;
+}
+
+footer {
+    margin-top: 30px;
+    color: #806080;
+    font-size: 15px;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 500px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}

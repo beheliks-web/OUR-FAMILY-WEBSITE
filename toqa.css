@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: linear-gradient(160deg, #fce4f2, #e5e5ff, #d9f5ff);
+  color: #553c70;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.welcome {
+  text-align: center;
+  padding: 45px 15px 25px;
+}
+
+.welcome h1 {
+  color: #a34eae;
+  font-size: 42px;
+  margin: 12px 0;
+  text-shadow: 2px 3px 0 white;
+}
+
+.welcome p {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.stars {
+  font-size: 28px;
+}
+
+.butterfly {
+  font-size: 42px;
+  margin-top: 12px;
+  animation: float 2s infinite alternate;
+}
+
+.game {
+  max-width: 750px;
+  margin: 10px auto 35px;
+  padding: 15px;
+}
+
+.progress {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: white;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 5px 15px #a77bb522;
+  font-weight: bold;
+}
+
+.challenge {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.challenge h2 {
+  color: #a34eae;
+  margin-bottom: 12px;
+}
+
+.challenge p {
+  line-height: 1.8;
+}
+
+.garden {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding: 20px;
+  background: #ffffffa8;
+  border: 3px dashed #d99bdc;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px #8863a322;
+}
+
+.item {
+  border: 0;
+  background: linear-gradient(145deg, white, #f9e5ff);
+  border-radius: 20px;
+  min-height: 95px;
+  font-size: 42px;
+  cursor: pointer;
+  box-shadow: 0 5px 10px #9d75b522;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.item:hover {
+  transform: scale(1.09) rotate(5deg);
+  background: #fff0ad;
+}
+
+.item:disabled {
+  opacity: 0.5;
+  cursor: default;
+  transform: none;
+}
+
+.message,
+.final-gift {
+  margin-top: 22px;
+  padding: 25px 18px;
+  text-align: center;
+  background: white;
+  border: 3px solid #e4b5e8;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #8863a333;
+  animation: appear 0.6s ease;
+}
+
+.message[hidden],
+.final-gift[hidden] {
+  display: none;
+}
+
+.message-icon,
+.gift-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.message h2,
+.final-gift h2 {
+  color: #a34eae;
+  margin-bottom: 12px;
+}
+
+.message p,
+.final-gift p {
+  line-height: 2;
+  margin-bottom: 15px;
+}
+
+#nextButton {
+  border: 0;
+  background: linear-gradient(135deg, #b65cc4, #8460d6);
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.gift-stars {
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 10px;
+  line-height: 2.3;
+}
+
+footer a {
+  color: #924baf;
+  font-weight: bold;
+}
+
+@keyframes float {
+  from { transform: translateY(0); }
+  to { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 450px) {
+  .garden {
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .item {
+    min-height: 78px;
+    font-size: 35px;
+  }
+
+  .welcome h1 {
+    font-size: 34px;
+  }
+}

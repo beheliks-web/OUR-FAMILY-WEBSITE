@@ -1,0 +1,140 @@
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #fff3df;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at top, #493064, transparent 60%),
+    linear-gradient(145deg, #100b18, #08070c);
+  background-attachment: fixed;
+}
+
+.container {
+  width: min(92%, 850px);
+  margin: auto;
+  padding: 30px 0;
+}
+
+.hero {
+  padding: 20px 10px 30px;
+}
+
+.star {
+  font-size: 65px;
+  color: #f1cc7b;
+  text-shadow: 0 0 25px #d9a94f;
+  animation: float 3s ease-in-out infinite;
+}
+
+.eyebrow {
+  color: #d8b9ed;
+  font-size: 17px;
+}
+
+h1 {
+  margin: 10px 0;
+  font-size: clamp(55px, 10vw, 85px);
+  color: #f3cf87;
+  text-shadow: 0 0 25px #a36a32;
+}
+
+.subtitle {
+  color: #e3d2ef;
+  font-size: 19px;
+}
+
+.photo-section,
+.prayer {
+  margin: 25px 0;
+  padding: 25px;
+  border: 1px solid #c59a55;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #32203e, #191121);
+  box-shadow: 0 0 25px #b8883025;
+}
+
+h2 {
+  color: #f3cf87;
+  margin-top: 0;
+}
+
+.child-photo {
+  display: block;
+  width: min(100%, 420px);
+  height: 360px;
+  object-fit: cover;
+  margin: 20px auto 0;
+  border: 3px double #d9ae61;
+  border-radius: 18px;
+  box-shadow: 0 0 25px #d9ae6140;
+}
+
+.prayer p {
+  font-size: 20px;
+  line-height: 2;
+  margin-bottom: 0;
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.back-button,
+.motion-button {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 16px;
+  text-decoration: none;
+  color: #f4cf83;
+  background: #21162b;
+  border: 1px solid #b58d50;
+  padding: 13px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.back-button:hover,
+.motion-button:hover {
+  background: #493064;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.no-motion *,
+.no-motion *::before,
+.no-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .child-photo {
+    height: 300px;
+  }
+
+  .prayer p {
+    font-size: 17px;
+  }
+}

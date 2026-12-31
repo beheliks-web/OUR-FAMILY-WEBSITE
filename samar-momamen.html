@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROJECT MOAMEN</title>
+  <link rel="stylesheet" href="moamen.css">
+  <script src="moamen.js" defer></script>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="top-label">CLASSIFIED PROJECT • 2027</div>
+    <div class="hero-line"></div>
+    <p class="intro">WELCOME TO THE NEXT LEVEL</p>
+    <h1>PROJECT <span>MOAMEN</span></h1>
+    <p class="subtitle">ليست كل الألغاز لها حلول سهلة...</p>
+    <button id="startMission">ابدأ المهمة</button>
+    <div class="hero-code">M-2027 / LEVEL 01</div>
+  </header>
+
+  <main>
+
+    <section class="mission-section" id="mission">
+      <div class="section-label">01 / THE CHALLENGE</div>
+      <h2>غرفة التحديات</h2>
+      <p class="section-description">
+        أمامك ثلاث مراحل. ركّز، حلّل، ولا تتسرع في اختيار إجابتك.
+      </p>
+
+      <div class="status-bar">
+        <span id="levelNumber">المرحلة 1 من 3</span>
+        <span id="progressText">التقدم: 0%</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressFill"></div>
+      </div>
+
+      <div class="puzzle-card">
+        <div class="puzzle-top">
+          <span id="levelTag">LEVEL 01</span>
+          <span class="live-dot">● ACTIVE</span>
+        </div>
+
+        <h3 id="puzzleTitle">شفرة الأرقام</h3>
+        <p id="puzzleQuestion"></p>
+
+        <div id="answerOptions" class="answers"></div>
+
+        <button id="hintButton" class="hint-button">
+          احصل على تلميح
+        </button>
+
+        <p id="hintText" class="hint-text" hidden></p>
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+
+        <button id="nextLevel" class="next-button" hidden>
+          انتقل إلى المرحلة التالية
+        </button>
+      </div>
+    </section>
+
+    <section class="memories">
+      <div class="section-label">02 / MEMORIES</div>
+      <h2>أربع لقطات.. وألف ذكرى</h2>
+      <p>مساحة للذكريات الجميلة التي تستحق أن تبقى.</p>
+
+      <div class="photos">
+        <img src="WhatsApp Image 2026-12-23 at 2.50.46 PM (1).jpeg" alt="ذكرى مؤمن الأولى">
+        <img src="WhatsApp Image 2026-12-23 at 2.50.46 PM (2).jpeg" alt="ذكرى مؤمن الثانية">
+        <img src="WhatsApp Image 2026-12-23 at 2.50.46 PM.jpeg" alt="ذكرى مؤمن الثالثة">
+        <img src="IMG-20180413-WA0007.jpg" alt="ذكرى مؤمن الرابعة">
+      </div>
+    </section>
+
+    <section class="message-section">
+      <div class="section-label">03 / PERSONAL MESSAGE</div>
+      <h2>إلى مؤمن</h2>
+      <p>
+        أتمنى لك النجاح والتوفيق في تالتة إعدادي،
+        وأن تكون الأيام القادمة مليئة بالإنجازات والفرص الجميلة.
+        خليك دائمًا صاحب طموح، وفكّر قبل كل خطوة،
+        فالقوة الحقيقية مش في التسرع، لكن في حسن الاختيار.
+        ربنا يوفقك ويكتب لك مستقبلًا أجمل مما تتمنى.
+      </p>
+    </section>
+
+    <section class="success-card" id="successCard" hidden>
+      <div class="success-symbol">★</div>
+      <p class="section-label">MISSION COMPLETED</p>
+      <h2>أحسنت يا مؤمن!</h2>
+      <p>
+        اجتزت المراحل الثلاث بنجاح.
+        تذكّر أن التفكير الهادئ والتركيز
+        هما سر الوصول إلى الحل الصحيح.
+      </p>
+      <div class="success-code">PROJECT MOAMEN / COMPLETE</div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>PROJECT MOAMEN — 2027</p>
+    <a href="samar.html">العودة إلى صفحة سمر</a>
+  </footer>
+
+</body>
+</html>

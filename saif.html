@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مملكة سيف</title>
+  <link rel="stylesheet" href="styling5.css">
+  <script src="script5.js" defer></script>
+</head>
+<body>
+
+  <!-- البوابة الملكية -->
+  <div id="entrance">
+    <div class="entrance-inner">
+
+      <div class="logo">
+        <svg viewBox="0 0 300 190" role="img"
+             aria-label="شعار سيف بالقوس والسهم">
+          <g fill="none" stroke="currentColor"
+             stroke-width="5" stroke-linecap="round"
+             stroke-linejoin="round">
+            <path d="M35 115 L88 35 M53 125 L106 45"/>
+            <path d="M185 20 Q280 75 185 135 M185 20 L185 135"/>
+            <path d="M95 76 H265 M245 61 L265 76 L245 91"/>
+          </g>
+          <text x="135" y="116" text-anchor="middle"
+                font-size="54" font-weight="bold"
+                fill="currentColor">سيف</text>
+          <text x="150" y="175" text-anchor="middle"
+                font-size="32" letter-spacing="7"
+                fill="currentColor">Seif</text>
+        </svg>
+      </div>
+
+      <h1>بوابة الملك سيف</h1>
+
+      <div class="gate" id="gate" aria-hidden="true">
+        <div class="door left"></div>
+        <div class="door right"></div>
+        <span class="crown">♛</span>
+      </div>
+
+      <button id="openGate" type="button"
+              aria-controls="kingdom">
+        فتح البوابة
+      </button>
+    </div>
+  </div>
+
+  <!-- الصفحة الرئيسية بعد فتح البوابة -->
+  <main id="kingdom" hidden>
+
+    <header class="page-header">
+      <p class="eyebrow">مملكة سيف</p>
+      <h1 id="pageTitle" tabindex="-1">سيف محمد سعد بحيلق</h1>
+      <p>رحلة من التعلّم والإنجاز والطموح</p>
+    </header>
+
+    <section class="panel">
+      <h2>من أنا؟</h2>
+      <p>
+        أنا سيف، بحب البرمجة وتصميم المواقع، وبستمتع لما أحوّل
+        فكرة في خيالي لمشروع أقدر أشوفه قدامي. بحب أتعلم
+        حاجات جديدة وأجرّبها بنفسي.
+      </p>
+      <p>
+        اتحاد الطلاب علّمني المسؤولية والعمل مع الفريق،
+        والكاراتيه علّمني الصبر والالتزام. ونفسي أكمل في
+        الهندسة والتكنولوجيا وأعمل مشاريع تفرّح أهلي.
+      </p>
+      <p class="signature">Seif</p>
+    </section>
+
+    <section class="panel">
+      <h2>رحلتي</h2>
+      <div class="timeline">
+        <article>
+          <h3>بداية الكاراتيه</h3>
+          <p>خطوات في طريق الانضباط والتدريب.</p>
+        </article>
+        <article>
+          <h3>اتحاد الطلاب</h3>
+          <p>تجربة في القيادة وتحمل المسؤولية.</p>
+        </article>
+        <article>
+          <h3>تعلّم البرمجة</h3>
+          <p>بدأت أتعلم HTML وCSS وأبني صفحات بنفسي.</p>
+        </article>
+        <article>
+          <h3>المشاريع</h3>
+          <p>حوّلت اللي اتعلمته لمواقع حقيقية.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>مشاريعي</h2>
+      <div class="cards">
+        <article>
+          <h3>موقع مصر</h3>
+          <p>موقع عن مصر ومدنها وآثارها وسلاح الجو المصري.</p>
+        </article>
+        <article>
+          <h3>موقع العائلة</h3>
+          <p>موقع يجمع ذكريات العائلة ويقدّم تهنئة لأهلي.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>مهاراتي</h2>
+      <div class="cards">
+        <article>
+          <h3>HTML</h3>
+          <p>بناء صفحات المواقع وتنظيم المحتوى.</p>
+        </article>
+        <article>
+          <h3>CSS</h3>
+          <p>التصميم والألوان والحركات.</p>
+        </article>
+        <article>
+          <h3>العمل الجماعي</h3>
+          <p>التعاون وتوزيع المسؤوليات.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>طموحاتي</h2>
+      <div class="cards">
+        <article>
+          <h3>الهندسة</h3>
+          <p>أفهم إزاي الأفكار تتحول لحلول عملية.</p>
+        </article>
+        <article>
+          <h3>البرمجة</h3>
+          <p>أطوّر مهاراتي وأبني مواقع أكبر.</p>
+        </article>
+        <article>
+          <h3>مشاريع المستقبل</h3>
+          <p>أعمل مشاريع مفيدة وأطوّر نفسي باستمرار.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>شهاداتي وإنجازاتي</h2>
+      <div class="cert-grid">
+        <img src="WhatsApp Image 2026-12-24 at 12.11.58 AM.jpeg" alt="الشهادة الأولى">
+        <img src="WhatsApp Image 2026-12-24 at 12.11.59 AM (1).jpeg" alt="الشهادة الثانية">
+        <img src="WhatsApp Image 2026-12-24 at 12.11.59 AM (6).jpeg" alt="الشهادة الثالثة">
+        <img src="WhatsApp Image 2026-12-24 at 12.11.59 AM.jpeg" alt="الشهادة الرابعة">
+        <img src="WhatsApp Image 2026-12-24 at 12.12.00 AM.jpeg" alt="الشهادة الخامسة">
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>ميدالياتي</h2>
+      <img class="medals" src="WhatsApp Image 2026-12-24 at 12.12.00 AM (6).jpeg"
+           alt="صورة جميع الميداليات">
+    </section>
+
+    <section class="panel family">
+      <h2>كلمة لأهلي</h2>
+      <p>
+        لأمي وأبي، شكرًا على دعمكم وتشجيعكم. كل خطوة بتعلمها
+        وكل إنجاز بعمله نفسي أشارككم فرحته، وربنا يديم علينا
+        المحبة واللمة الحلوة.
+      </p>
+      <p class="signature">Seif</p>
+    </section>
+
+  </main>
+  <nav class="back-home">
+  <a href="index.html">الرجوع للصفحة الرئيسية</a>
+</nav>
+</body>
+</html>

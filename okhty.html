@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>هدى | أختي الغالية</title>
+  <link rel="stylesheet" href="okhty.css">
+  <script src="okhty.js" defer></script>
+</head>
+<body>
+
+  <!-- شاشة كلمة المرور -->
+  <section id="passwordScreen" class="screen">
+    <div class="password-card">
+      <div class="mini-butterfly">🦋</div>
+      <p class="eyebrow">عالم خاص</p>
+      <h1>هذه المساحة لهدى</h1>
+      <p>هناك هدية صغيرة تنتظرك...</p>
+
+      <input
+        type="password"
+        id="passwordInput"
+        placeholder="اكتبي كلمة المرور"
+        autocomplete="off"
+      >
+
+      <button id="passwordButton">دخول إلى عالمك</button>
+      <p id="errorMessage" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- بوابة الفراشة -->
+  <section id="butterflyScreen" class="screen" hidden>
+    <div class="portal-content">
+      <p class="eyebrow">أهلًا بكِ يا هدى</p>
+      <h1>بوابة عالمك الجميل</h1>
+
+      <button id="butterflyGate" aria-label="افتحي بوابة الفراشة">
+        <span class="wing wing-left">
+          <span class="wing-top"></span>
+          <span class="wing-bottom"></span>
+        </span>
+
+        <span class="butterfly-body"></span>
+
+        <span class="wing wing-right">
+          <span class="wing-top"></span>
+          <span class="wing-bottom"></span>
+        </span>
+
+        <span class="gate-hint">اضغطي لفتح البوابة</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- الصفحة الرئيسية لهدى -->
+  <main id="mainContent" hidden>
+
+    <header class="hero">
+      <span class="eyebrow">إلى أختي الغالية</span>
+      <h1>هدى</h1>
+      <p>لكِ مكانة لا تشبه أحدًا، ووجودكِ في حياتنا نعمة جميلة.</p>
+      <div class="gold-line"></div>
+      <p class="hero-small">هذه الصفحة صُنعت خصيصًا لتكون ذكرى جميلة لكِ.</p>
+    </header>
+
+    <section class="photo-section">
+      <h2>صورتكِ في عالمك الخاص</h2>
+      <div class="photo-frame">
+        <img src="IMG-20250614-WA0003.jpg" alt="صورة هدى">
+      </div>
+      <p class="photo-caption">صورة واحدة، ومكانة لا تختصرها الصور.</p>
+    </section>
+
+    <section class="message-section">
+      <span class="decorative-star">✦</span>
+      <h2>رسالة من أخيكِ</h2>
+
+      <p>
+        يا هدى، يمكن مش دايمًا بعرف أعبّر عن اللي جوايا،
+        لكن عايزك تعرفي إنك أختي الغالية، وإن وجودك في حياتي
+        له قيمة كبيرة.
+        أتمنى أشوفك دايمًا سعيدة، وناجحة، وواثقة في نفسك.
+        خلي عندك أحلام كبيرة، وامشي وراها خطوة بخطوة،
+        وافتكري إن ليكِ أخ بيتمنى لكِ الخير والفرحة من قلبه.
+      </p>
+    </section>
+
+    <section class="prayer-section">
+      <span class="decorative-star">✧</span>
+      <h2>دعوة من القلب</h2>
+
+      <p>
+        اللهم احفظ هدى بعينك التي لا تنام،
+        واملأ قلبها بالطمأنينة والسعادة.
+        اللهم وفّقها في دراستها، وافتح لها أبواب العلم والنجاح،
+        وارزقها صحبة طيبة وأيامًا جميلة ومستقبلًا مشرقًا.
+        اللهم حقق لها ما تتمنى، واكتب لها الخير أينما كان،
+        واجعل الابتسامة لا تفارق وجهها أبدًا.
+      </p>
+    </section>
+
+    <footer>
+      <div class="gold-line"></div>
+      <h2>هدى... أختي دائمًا</h2>
+      <p>بكل الحب والتقدير، من أخيكِ سيف.</p>
+    </footer>
+
+    <nav class="navigation">
+      <a href="index.html">العودة إلى الصفحة الرئيسية</a>
+    </nav>
+
+  </main>
+
+  <button id="motionButton" class="control-button" hidden>
+    إيقاف الحركة
+  </button>
+
+</body>
+</html>

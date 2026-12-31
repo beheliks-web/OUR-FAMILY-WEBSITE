@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Tahoma, Arial, sans-serif;
+  text-align: center;
+  color: #fff3dc;
+  background:
+    radial-gradient(ellipse at top, #164b49, transparent 65%),
+    #081e24;
+}
+
+.page {
+  max-width: 760px;
+  margin: auto;
+  padding: 40px 18px;
+}
+
+.eyebrow {
+  color: #e9c47e;
+  font-size: 18px;
+}
+
+h1 {
+  font-size: clamp(38px, 8vw, 68px);
+  margin: 12px 0 30px;
+  text-shadow: 0 0 24px #b58a4a;
+}
+
+h2 {
+  color: #e9c47e;
+}
+
+.panel {
+  margin: 25px 0;
+  padding: 25px 16px;
+  border: 1px solid #b58a4a;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #164345, #102a30);
+  box-shadow: 0 12px 30px #0004;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: #e9c47e;
+  color: #21180d;
+  cursor: pointer;
+}
+
+button:focus-visible, a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+#play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 20px 30px;
+  border-radius: 50px;
+  font-size: 24px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ffe5ac, #d9a14c);
+  box-shadow: 0 0 24px #e9c47e44;
+}
+
+#symbol {
+  font-size: 32px;
+}
+
+#restart {
+  margin-top: 18px;
+  background: transparent;
+  color: #e9c47e;
+  border: 1px solid #e9c47e;
+}
+
+#gate {
+  max-width: 300px;
+  margin: 22px auto 0;
+}
+
+#gate label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+#code {
+  width: 100%;
+  padding: 12px;
+  text-align: center;
+  font-size: 26px;
+  border: 2px solid #e9c47e;
+  border-radius: 12px;
+  background: #081e24;
+  color: white;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.keypad button {
+  font-size: 26px;
+  padding: 12px;
+}
+
+#status, #message {
+  color: #ead4ae;
+  line-height: 1.6;
+}
+
+footer a {
+  display: inline-block;
+  color: #e9c47e;
+  text-decoration: none;
+  border: 1px solid #b58a4a;
+  padding: 12px 20px;
+  border-radius: 12px;
+}

@@ -1,0 +1,331 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#210d18">
+  <title>SARA | THE FUTURE DOCTOR</title>
+  <link rel="stylesheet" href="mayada-sara.css">
+  <script src="mayada-sara.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-mark">✦</span> SARA
+      <small>FUTURE DOCTOR</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+
+    <nav id="mainNav">
+      <a class="home-return" href="index.html">⌂ الرئيسية</a>
+      <a href="#academy">الأكاديمية</a>
+      <a href="#challenge">التحدي</a>
+      <a href="#cases">ملفات التفكير</a>
+      <a href="#memories">الذكريات</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">A DREAM THAT NEVER ENDS</p>
+
+        <div class="orbit">
+          <span>✚</span>
+          <i></i>
+        </div>
+
+        <h1>SARA</h1>
+        <h2>THE FUTURE <em>DOCTOR</em></h2>
+
+        <p class="hero-line">
+          كل حلم عظيم يبدأ بخطوة… ورحلتك لسه في أولها.
+        </p>
+
+        <a class="primary-btn" href="#academy">
+          ابدئي الرحلة <span>←</span>
+        </a>
+
+        <p class="hero-note">SCIENCE · KNOWLEDGE · HOPE</p>
+      </div>
+
+      <div class="hero-side">
+        <div class="medical-seal">
+          ✚
+          <span>THE<br>FUTURE</span>
+        </div>
+        <p>رحلة من الحلم<br>إلى عالم المعرفة</p>
+      </div>
+
+      <a class="scroll-cue" href="#academy">
+        اكتشفي الموقع <span>⌄</span>
+      </a>
+    </section>
+
+    <section class="intro section" id="academy">
+      <div class="section-heading">
+        <p class="eyebrow">WELCOME TO YOUR WORLD</p>
+        <h2>أهلًا بكِ في <em>عالمك الطبي</em></h2>
+        <p>
+          هنا مساحة للفضول والتعلّم والتجربة.
+          كل معلومة جديدة خطوة، وكل سؤال بداية لاكتشاف.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">✚</span>
+          <h3>اكتشفي</h3>
+          <p>اقتربي من العلوم الطبية وتعرّفي على تخصصاتها.</p>
+          <b>01 / DISCOVER</b>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">⌕</span>
+          <h3>فكّري</h3>
+          <p>استخدمي الملاحظة والمنطق لحل التحديات.</p>
+          <b>02 / THINK</b>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">✧</span>
+          <h3>تقدّمي</h3>
+          <p>كل محاولة فرصة للتعلّم، وكل إنجاز بداية لخطوة جديدة.</p>
+          <b>03 / GROW</b>
+        </article>
+      </div>
+    </section>
+
+    <section class="challenge section" id="challenge">
+      <div class="section-heading">
+        <p class="eyebrow">MEDICAL MIND CHALLENGE</p>
+        <h2>تحدّي <em>العقل الطبي</em></h2>
+        <p>
+          اختبري معلوماتك في أسئلة علمية عامة.
+          اختاري إجابة واحدة ثم اعرفي نتيجتك.
+        </p>
+      </div>
+
+      <div class="quiz-panel">
+        <div class="quiz-top">
+          <span id="questionCount">السؤال 1 من 10</span>
+          <span class="score">النقاط: <b id="score">0</b></span>
+        </div>
+
+        <div class="progress">
+          <span id="progressBar"></span>
+        </div>
+
+        <h3 id="questionText">جارٍ تجهيز السؤال...</h3>
+
+        <div class="answers" id="answers"></div>
+
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+
+        <div class="quiz-actions">
+          <button class="secondary-btn" id="nextQuestion" disabled>
+            السؤال التالي ←
+          </button>
+
+          <button class="text-btn" id="restartQuiz">
+            إعادة التحدي
+          </button>
+        </div>
+      </div>
+
+      <div class="achievement-row">
+        <span class="achievement-icon">✦</span>
+
+        <div>
+          <b>كل إجابة تعلّم جديد</b>
+          <p>
+            النتيجة للتشجيع والتعلّم فقط،
+            وليست تقييمًا لقدراتك أو لمستقبلك.
+          </p>
+        </div>
+
+        <span class="achievement-count" id="achievementCount">0 / 10</span>
+      </div>
+    </section>
+
+    <section class="cases section" id="cases">
+      <div class="section-heading">
+        <p class="eyebrow">THINK LIKE A SCIENTIST</p>
+        <h2>ملفات <em>التفكير العلمي</em></h2>
+        <p>
+          مواقف تعليمية خيالية تختبر الملاحظة والاستنتاج،
+          وليست حالات مرضية حقيقية.
+        </p>
+      </div>
+
+      <div class="case-grid">
+        <article class="case-card">
+          <span class="case-number">FILE 01</span>
+          <div class="case-symbol">◉</div>
+          <h3>سرّ النبات</h3>
+          <p>
+            نباتان في ظروف مختلفة…
+            ما العامل الذي قد يفسّر اختلاف نموهما؟
+          </p>
+          <button class="case-btn" data-case="0">افتحي الملف</button>
+        </article>
+
+        <article class="case-card">
+          <span class="case-number">FILE 02</span>
+          <div class="case-symbol">⌁</div>
+          <h3>رحلة الهواء</h3>
+          <p>كيف ينتقل الأكسجين من الهواء إلى خلايا الجسم؟</p>
+          <button class="case-btn" data-case="1">افتحي الملف</button>
+        </article>
+
+        <article class="case-card">
+          <span class="case-number">FILE 03</span>
+          <div class="case-symbol">◇</div>
+          <h3>لغز الضوء</h3>
+          <p>لماذا نرى الأشياء بألوان مختلفة تحت الضوء الأبيض؟</p>
+          <button class="case-btn" data-case="2">افتحي الملف</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="specialties section">
+      <div class="section-heading">
+        <p class="eyebrow">A WORLD OF POSSIBILITIES</p>
+        <h2>نوافذ على <em>عالم الطب</em></h2>
+        <p>مجالات متنوعة، يجمعها حب العلم وخدمة الإنسان.</p>
+      </div>
+
+      <div class="specialty-list">
+        <div>
+          <span>01</span>
+          <b>طب الأطفال</b>
+          <small>رعاية صحة الأطفال ومراحل نموهم</small>
+          <i>✧</i>
+        </div>
+
+        <div>
+          <span>02</span>
+          <b>طب القلب</b>
+          <small>دراسة القلب والدورة الدموية</small>
+          <i>♡</i>
+        </div>
+
+        <div>
+          <span>03</span>
+          <b>طب العيون</b>
+          <small>دراسة العين والإبصار</small>
+          <i>◎</i>
+        </div>
+
+        <div>
+          <span>04</span>
+          <b>طب الطوارئ</b>
+          <small>التعامل مع الحالات العاجلة ضمن فريق طبي</small>
+          <i>✚</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">MOMENTS & MEMORIES</p>
+        <h2>من <em>حكايات سارة</em></h2>
+        <p>
+          ذكريات صغيرة تحمل حكايات كبيرة.
+          أضيفي صوركِ في الإطارات التالية.
+        </p>
+      </div>
+
+      <div class="memory-grid">
+        <figure>
+          <img src="IMG0256A.jpg" alt="ذكرى سارة الأولى">
+          <figcaption>ذكرى جميلة <span>✦</span></figcaption>
+        </figure>
+
+        <figure>
+          <img src="IMG-20180413-WA0007.jpg" alt="ذكرى سارة الثانية">
+          <figcaption>حكاية لا تُنسى <span>✦</span></figcaption>
+        </figure>
+      </div>
+
+      <p class="photo-hint">
+        ضعي صورتين باسم <b>sara1.jpg</b> و <b>sara2.jpg</b>
+        داخل مجلد images.
+      </p>
+    </section>
+
+    <section class="letter section">
+      <div class="letter-card">
+        <p class="eyebrow">A MESSAGE FROM SAIF</p>
+        <div class="letter-star">✧</div>
+        <h2>إلى سارة…</h2>
+
+        <p class="letter-text">
+          أتمنى تفضلي متمسكة بحلمك، وتؤمني إن كل خطوة
+          بتتعلمي فيها حاجة جديدة بتقرّبك من الشخص اللي
+          نفسك تكونيه. الطريق محتاج صبر واجتهاد، ومش لازم
+          كل حاجة تحصل بسرعة. خدي كل يوم بخطوته، وافتكري
+          إن قيمتك أكبر من أي نتيجة أو امتحان. بتمنالك
+          التوفيق والنجاح، وإنك تكتبي حكايتك بالطريقة اللي
+          تفرّحك وتشبِهك.
+        </p>
+
+        <p class="signature">من سيف</p>
+      </div>
+    </section>
+
+    <section class="ending">
+      <div class="ending-mark">✚</div>
+
+      <p class="eyebrow">THE JOURNEY GOES ON</p>
+
+      <h2>
+        HER STORY IS<br>
+        <em>STILL BEING WRITTEN...</em>
+      </h2>
+
+      <p>حكايتها ما زالت تُكتب… والقادم يحمل فرصًا جديدة.</p>
+
+      <div class="ending-actions">
+        <a href="#home" class="back-top">
+          العودة إلى بداية صفحة سارة ↑
+        </a>
+
+        <a href="mayada.html" class="back-top home-return">
+          العودة إلى الموقع مياده⌂
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>SARA · THE FUTURE DOCTOR</span>
+    <span>MADE WITH RESPECT & HOPE</span>
+  </footer>
+
+  <div class="modal" id="caseModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+      <button class="modal-close" id="closeModal" aria-label="إغلاق">
+        ×
+      </button>
+
+      <p class="eyebrow" id="modalTag">SCIENTIFIC FILE</p>
+
+      <h2 id="modalTitle"></h2>
+
+      <p id="modalQuestion"></p>
+
+      <div id="modalOptions" class="answers"></div>
+
+      <p id="modalFeedback" class="feedback"></p>
+    </div>
+  </div>
+</body>
+</html>

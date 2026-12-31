@@ -1,0 +1,53 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #fff3dc;
+  background:
+    radial-gradient(ellipse at top, #28615e, transparent 65%),
+    #081e24;
+}
+
+.page {
+  width: min(100%, 760px);
+  padding: 30px 18px;
+  text-align: center;
+}
+
+figure {
+  margin: 0 0 24px;
+  padding: 12px;
+  border: 1px solid #e9c47e;
+  border-radius: 22px;
+  background: #123437;
+  box-shadow: 0 12px 35px #0006;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+figcaption {
+  padding: 18px 8px 8px;
+  color: #e9c47e;
+  font-size: 20px;
+}
+
+button {
+  padding: 14px 22px;
+  border: 1px solid #e9c47e;
+  border-radius: 14px;
+  background: #123437;
+  color: #fff3dc;
+  font: inherit;
+  cursor: pointer;
+}

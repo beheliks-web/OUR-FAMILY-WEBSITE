@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>شجرة العائلة | SAIF</title>
+
+    <link rel="stylesheet" href="styling4.css">
+</head>
+
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <main class="container">
+
+        <a href="index.html" class="back-button">
+            <span>⌂</span>
+            العودة للرئيسية
+        </a>
+
+        <!-- المقدمة -->
+
+        <header class="hero reveal">
+
+            <p class="bismillah">
+                بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+            </p>
+
+            <div class="ornament">✦ ━ ❖ ━ ✦</div>
+
+            <p class="eyebrow">حكاية أجيال وجذور لا تنسى</p>
+
+            <h1>شجرة العائلة</h1>
+
+            <p class="subtitle">
+                من الجذور تبدأ الحكايات... وبالمحبة تستمر الأجيال
+            </p>
+
+            <div class="gold-line"></div>
+
+            <p class="intro">
+                هنا نلتقي جميعًا في شجرة واحدة،
+                تجمع أسماء أجدادنا وآبائنا وأبنائنا،
+                وتحفظ صلة القرابة بين أفراد عائلتنا.
+            </p>
+
+        </header>
+
+
+        <!-- أدوات التحكم -->
+
+        <section class="controls reveal">
+
+            <button id="zoomIn" class="control-button">
+                +
+                <span>تكبير</span>
+            </button>
+
+            <button id="zoomOut" class="control-button">
+                −
+                <span>تصغير</span>
+            </button>
+
+            <button id="resetZoom" class="control-button">
+                ↺
+                <span>إعادة ضبط</span>
+            </button>
+
+        </section>
+
+
+        <!-- الشجرة -->
+
+        <section class="tree-section">
+
+            <div class="tree-heading reveal">
+                <span>✧</span>
+                <h2>جذور عائلتنا</h2>
+                <span>✧</span>
+            </div>
+
+            <p class="tree-instruction">
+                يمكنك تحريك الشجرة والتكبير والتصغير،
+                والضغط على بطاقة الشخص لفتح صفحته.
+            </p>
+
+
+            <div class="tree-viewport" id="treeViewport">
+
+                <div class="tree-canvas" id="treeCanvas">
+
+                    <!-- الفرع الأبوي -->
+
+                    <section class="branch father-branch">
+
+                        <h2 class="branch-title">
+                            فرع عائلة الأب
+                        </h2>
+
+                        <div class="couple">
+
+                            <a href="deceased.html" class="person deceased-person">
+                                <span class="person-icon">✧</span>
+                                <strong>سعد سعد بحيلق</strong>
+                                <small>الجد الأبوي</small>
+                                <span class="passed">رحمه الله</span>
+                            </a>
+
+                            <div class="marriage-line"></div>
+
+                            <a href="index.html" class="person">
+                                <span class="person-icon">♕</span>
+                                <strong>نادية جويلي</strong>
+                                <small>الجدة الأبوية</small>
+                            </a>
+
+                        </div>
+
+                        <div class="generation-line"></div>
+
+                        <div class="children father-children">
+
+                            <!-- الأب -->
+
+                            <div class="family-unit">
+
+                                <a href="my-father.html" class="person">
+                                    <span class="person-icon">♛</span>
+                                    <strong>محمد سعد بحيلق</strong>
+                                    <small>الأب</small>
+                                </a>
+
+                                <div class="generation-line"></div>
+
+                                <div class="grandchildren">
+
+                                    <a href="saif.html" class="person special-person">
+                                        <strong>سيف محمد سعد بحيلق</strong>
+                                        <small>الابن</small>
+                                    </a>
+
+                                    <a href="sister.html" class="person">
+                                        <strong>هدى محمد بحيلق</strong>
+                                        <small>الابنة</small>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- العم -->
+
+                            <div class="family-unit">
+
+                                <a href="my-uncle.html" class="person">
+                                    <span class="person-icon">♛</span>
+                                    <strong>هاني سعد بحيلق</strong>
+                                    <small>العم</small>
+                                </a>
+
+                                <div class="generation-line"></div>
+
+                                <div class="grandchildren">
+
+                                    <a href="islam.html" class="person">
+                                        <strong>إسلام هاني بحيلق</strong>
+                                        <small>الابن</small>
+                                    </a>
+
+                                    <a href="khadija.html" class="person">
+                                        <strong>خديجة هاني سعد بحيلق</strong>
+                                        <small>الابنة</small>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- العمة -->
+
+                            <div class="family-unit">
+
+                                <a href="my-aunt.html" class="person">
+                                    <span class="person-icon">♕</span>
+                                    <strong>هدى سعد بحيلق</strong>
+                                    <small>العمة</small>
+                                </a>
+
+                                <div class="generation-line"></div>
+
+                                <div class="grandchildren">
+
+                                    <a href="karim.html" class="person">
+                                        <strong>كريم أمير محيلب</strong>
+                                        <small>الابن</small>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <div class="central-divider">
+                        <span>✦ عائلة واحدة ✦</span>
+                    </div>
+
+
+                    <!-- الفرع الأموي -->
+
+                    <section class="branch mother-branch">
+
+                        <h2 class="branch-title">
+                            فرع عائلة الأم
+                        </h2>
+
+                        <div class="couple">
+
+                            <a href="deceased.html" class="person deceased-person">
+                                <span class="person-icon">✧</span>
+                                <strong>محمد حمام حجاج</strong>
+                                <small>الجد الأموي</small>
+                                <span class="passed">رحمه الله</span>
+                            </a>
+
+                            <div class="marriage-line"></div>
+
+                            <a href="deceased.html" class="person deceased-person">
+                                <span class="person-icon">✧</span>
+                                <strong>ليلى عوض الزعلوك</strong>
+                                <small>الجدة الأمومية</small>
+                                <span class="passed">رحمها الله</span>
+                            </a>
+
+                        </div>
+
+                        <div class="generation-line"></div>
+
+                        <div class="children mother-children">
+
+                            <!-- خالي محمد -->
+
+                            <div class="family-unit">
+
+                                <a href="mother-mohamed.html" class="person">
+                                    <span class="person-icon">♛</span>
+                                    <strong>خالي محمد</strong>
+                                    <small>الابن</small>
+                                </a>
+                                  <div class="generation-line"></div>
+
+                                <div class="grandchildren">
+
+                                    <a href="#" class="person">
+                                        <strong>هاني</strong>
+                                        <small>الابن</small>
+                                    </a>
+                                      <a href="#" class="person">
+                                        <strong>حمام</strong>
+                                        <small>الابن</small>
+                                    
+                                    </a>
+                                      <a href="#" class="person">
+                                        <strong>نشات</strong>
+                                        <small>الابن</small>
+                                    
+                                    </a>
+                                </div>
+                            </div>
+
+
+                            <!-- خالي فاضل -->
+
+                            <div class="family-unit">
+
+                                <a href="mother-fadel.html" class="person">
+                                    <span class="person-icon">♛</span>
+                                    <strong>خالي فاضل</strong>
+                                    <small>الابن</small>
+                                </a>
+
+                                <div class="generation-line"></div>
+
+                                <div class="grandchildren">
+
+                                    <a href="#" class="person">
+                                        <strong>آية</strong>
+                                        <small>الابنة</small>
+                                    </a>
+                                      <a href="#" class="person">
+                                        <strong>محمد</strong>
+                                        <small>الابن</small>
+                                    
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- الأم -->
+
+                            <div class="family-unit">
+
+                                <a href="my-mother.html" class="person">
+                                    <span class="person-icon">♕</span>
+                                    <strong>ليلى حمام حجاج</strong>
+                                    <small>الأم</small>
+                                </a>
+
+                                <div class="generation-line"></div>
+
+                                <div class="grandchildren">
+
+                                    <a href="saif.html" class="person special-person">
+                                        <strong>سيف محمد سعد بحيلق</strong>
+                                        <small>الابن</small>
+                                    </a>
+
+                                    <a href="sister.html" class="person">
+                                        <strong>هدى محمد بحيلق</strong>
+                                        <small>الابنة</small>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- خالتي سميرة -->
+
+                            <div class="family-unit">
+
+                                <a href="aunt-samira.html" class="person">
+                                    <span class="person-icon">♕</span>
+                                    <strong>خالتي سميرة</strong>
+                                    <small>الابنة</small>
+                                </a>
+
+                                <div class="generation-line"></div>
+
+                                <div class="grandchildren">
+
+                                    <a href="#" class="person">
+                                        <strong>رشا</strong>
+                                        <small>الابنة</small>
+                                    </a>
+
+                                    <a href="#" class="person">
+                                        <strong>ميادة</strong>
+                                        <small>الابنة</small>
+                                    </a>
+
+                                    <a href="#" class="person">
+                                        <strong>مريم</strong>
+                                        <small>الابنة</small>
+                                    </a>
+
+                                    <a href="#" class="person">
+                                        <strong>سمر</strong>
+                                        <small>الابنة</small>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- خالتي منيرة -->
+
+                            <div class="family-unit">
+
+                                <a href="aunt-moneira.html" class="person">
+                                    <span class="person-icon">♕</span>
+                                    <strong>خالتي منيرة</strong>
+                                    <small>الابنة</small>
+                                </a>
+
+                                <div class="generation-line"></div>
+
+                                <div class="grandchildren">
+
+                                    <a href="#" class="person">
+                                        <strong>السعيد</strong>
+                                        <small>الابن</small>
+                                    </a>
+
+                                    <a href="#" class="person">
+                                        <strong>مريم</strong>
+                                        <small>الابنة</small>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- خالتي هند -->
+
+                            <div class="family-unit">
+
+                                <a href="aunt-hend.html" class="person">
+                                    <span class="person-icon">♕</span>
+                                    <strong>خالتي هند</strong>
+                                    <small>الابنة</small>
+                                </a>
+                                      <a href="#" class="person">
+                                        <strong>مروه</strong>
+                                        <small>الابنه</small>
+                                    
+                                    </a>
+                                    <a href="#" class="person">
+                                        <strong>شرين </strong>
+                                        <small>الابنه</small>
+                                    
+                                    </a>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- مفتاح الألوان -->
+
+        <section class="legend reveal">
+
+            <h2>دليل الشجرة</h2>
+
+            <div class="legend-items">
+
+                <span>
+                    <i class="legend-dot gold"></i>
+                    أفراد العائلة
+                </span>
+
+                <span>
+                    <i class="legend-dot green"></i>
+                    الفرع الأبوي
+                </span>
+
+                <span>
+                    <i class="legend-dot rose"></i>
+                    الفرع الأموي
+                </span>
+
+                <span>
+                    <i class="legend-dot gray"></i>
+                    الراحلون
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <footer class="footer reveal">
+
+            <div class="ornament">✦ ━━━━━ ✦</div>
+
+            <p>
+                مهما تعددت الفروع... تجمعنا جذور واحدة.
+            </p>
+
+            <span class="signature">SAIF</span>
+
+            <small>
+                تصميم وتنفيذ سيف محمد سعد بحيلق
+            </small>
+
+        </footer>
+
+    </main>
+
+    <script src="script4.js"></script>
+
+</body>
+</html>

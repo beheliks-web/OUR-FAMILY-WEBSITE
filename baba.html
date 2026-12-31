@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أبي ظهري وسندي</title>
+  <link rel="stylesheet" href="baba.css">
+  <script src="baba.js" defer></script>
+</head>
+<body>
+
+  <section class="entrance" id="entrance">
+    <p class="eyebrow">إلى أبي الغالي</p>
+    <h1>درع الأمان</h1>
+
+    <button class="shield" id="openPage" type="button"
+            aria-label="افتح بوابة أبي ظهري وسندي">
+      <svg viewBox="0 0 240 280" aria-hidden="true">
+        <defs>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="45%" stop-color="#849ab3"/>
+            <stop offset="70%" stop-color="#e3f3ff"/>
+            <stop offset="100%" stop-color="#526a83"/>
+          </linearGradient>
+          <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#0d305b"/>
+            <stop offset="50%" stop-color="#087eac"/>
+            <stop offset="100%" stop-color="#06172e"/>
+          </linearGradient>
+          <clipPath id="shieldShape">
+            <path d="M120 8 L226 42 V126
+                     Q226 210 120 270
+                     Q14 210 14 126 V42 Z"/>
+          </clipPath>
+          <clipPath id="leftHalf">
+            <rect x="0" y="0" width="120" height="280"/>
+          </clipPath>
+          <clipPath id="rightHalf">
+            <rect x="120" y="0" width="120" height="280"/>
+          </clipPath>
+          <g id="shieldArt">
+            <path d="M120 8 L226 42 V126
+                     Q226 210 120 270
+                     Q14 210 14 126 V42 Z"
+                  fill="url(#metal)"/>
+            <path d="M120 24 L210 53 V125
+                     Q210 199 120 250
+                     Q30 199 30 125 V53 Z"
+                  fill="url(#blue)" stroke="#6deaff" stroke-width="3"/>
+            <path d="M120 42 L192 65 V125
+                     Q192 185 120 228
+                     Q48 185 48 125 V65 Z"
+                  fill="none" stroke="#a5efff" stroke-width="2"/>
+            <path d="M120 25 V250 M31 80 L120 112 L209 80"
+                  stroke="#d6faff" opacity=".28" fill="none"/>
+          </g>
+        </defs>
+        <g class="half left" clip-path="url(#leftHalf)">
+          <use href="#shieldArt"/>
+        </g>
+        <g class="half right" clip-path="url(#rightHalf)">
+          <use href="#shieldArt"/>
+        </g>
+      </svg>
+      <span class="shieldText">ظهري<br>وسندي</span>
+    </button>
+
+    <p class="hint">اضغط على الدرع لفتح البوابة</p>
+  </section>
+
+  <main id="fatherPage" hidden>
+    <header class="hero">
+      <p class="eyebrow">رسالة من القلب</p>
+      <h1>أبي ظهري وسندي</h1>
+      <p>ملجئي وقت الشدة، وأماني حين تضيق الدنيا.</p>
+      <img src="بابا.jpg" alt="صورة أبي">
+    </header>
+
+    <section class="panel">
+      <h2>إلى أبي</h2>
+      <p>
+        يا أبي، أنت الإنسان الذي ألجأ إليه حين تشتد عليّ الأيام،
+        والصوت الذي يمنحني الطمأنينة حين أحتار.
+        منك تعلمت أن القوة ليست في الصوت العالي،
+        بل في الصبر وتحمل المسؤولية والوقوف بجانب من نحب.
+      </p>
+      <p>
+        مهما كبرت، ستظل ظهري وسندي، وأول من أبحث عنه
+        عندما أحتاج إلى الأمان. شكرًا لكل ما بذلته من أجلنا.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>دعاء لأبي</h2>
+      <p>
+        اللهم احفظ أبي، وأطل عمره في طاعتك،
+        وارزقه الصحة وراحة البال، واجزه عنا خير الجزاء،
+        واجعل أيامه مليئة بالخير والفرح.
+      </p>
+    </section>
+
+    <footer>
+      <button id="replay" type="button">إعادة فتح البوابة</button>
+      <a href="index.html">العودة للصفحة الرئيسية</a>
+    </footer>
+  </main>
+
+</body>
+</html>

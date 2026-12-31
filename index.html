@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>عائلتنا حكاية لا تنتهي</title>
+
+    <meta name="description" content="مساحة تجمع حكايات عائلتنا وذكرياتها وأجمل لحظاتها.">
+
+    <!-- ملف التصميم -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- طبقة المؤثرات المتحركة -->
+    <div class="effects-layer" id="effectsLayer"></div>
+
+    <!-- شاشة الافتتاح السينمائية -->
+    <section class="intro-screen" id="introScreen">
+
+        <div class="intro-light intro-light-one"></div>
+        <div class="intro-light intro-light-two"></div>
+
+        <div class="intro-lines">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="intro-content">
+
+            <p class="intro-small-text" data-assemble>
+                حكايتنا تبدأ من هنا
+            </p>
+
+            <h1 class="intro-title" data-assemble>
+                عائلتنا
+            </h1>
+
+            <p class="intro-subtitle" data-assemble>
+                حكاية لا تنتهي
+            </p>
+
+            <div class="intro-divider"></div>
+
+            <p class="intro-english" data-assemble>
+                I LOVE YOU MY FAMILY
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- الصفحة الرئيسية -->
+    <main id="mainPage">
+
+        <!-- شريط التنقل -->
+        <header class="top-bar">
+
+            <div class="site-logo">
+                <span class="logo-mark">F</span>
+                <span>عائلتنا</span>
+            </div>
+
+            <button class="menu-button" id="menuButton"
+                    aria-label="فتح القائمة"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="navigation">
+
+                <a href="index.html">الرئيسية</a>
+                <a href="father.html">عائلة الأب</a>
+                <a href="mother.html">عائلة الأم</a>
+                <a href="deceased.html">الراحلون</a>
+                <a href="tree.html">شجرة العائلة</a>
+                <a href="saif.html">خاص بسيف</a>
+
+            </nav>
+
+        </header>
+
+
+        <!-- المشهد الرئيسي -->
+        <section class="hero-section">
+
+            <div class="hero-glow"></div>
+
+            <p class="hero-intro" data-assemble>
+                أهلاً بكم في عالم عائلتنا
+            </p>
+
+            <h1 class="hero-title" data-assemble>
+                عائلتنا حكاية لا تنتهي
+            </h1>
+
+            <p class="hero-description" data-assemble>
+                هنا نحتفظ بالذكريات، ونجمع الحكايات،
+                ونحفظ أسماء من صنعوا أجمل أيامنا.
+            </p>
+
+            <div class="hero-decoration">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <p class="hero-signature" data-assemble>
+                عائلة واحدة... وذكريات لا تُنسى
+            </p>
+
+        </section>
+
+
+        <!-- عبارة الحب -->
+        <section class="love-section">
+
+            <div class="love-line"></div>
+
+            <h2 data-assemble>
+                I LOVE YOU MY FAMILY
+            </h2>
+
+            <p data-assemble>
+                أنتم أجمل حكاية في حياتي
+            </p>
+
+            <div class="love-line"></div>
+
+        </section>
+
+
+        <!-- أبواب العائلة -->
+        <section class="family-section" id="familySections">
+
+            <div class="section-heading">
+
+                <p class="section-overline" data-assemble>
+                    OUR FAMILY
+                </p>
+
+                <h2 data-assemble>
+                    أبواب حكايتنا
+                </h2>
+
+                <p data-assemble>
+                    اختر الباب الذي تريد الدخول منه
+                </p>
+
+            </div>
+
+
+            <!-- المستطيلات الأربعة -->
+            <div class="family-grid">
+
+                <a href="father.html" class="family-card father-card">
+
+                    <div class="card-icon">✦</div>
+
+                    <h3 data-assemble>عائلة الأب</h3>
+
+                    <p data-assemble>
+                        جذور وحكايات من عائلتنا
+                    </p>
+
+                    <span class="card-arrow">←</span>
+
+                </a>
+
+
+                <a href="mother.html" class="family-card mother-card">
+
+                    <div class="card-icon">✧</div>
+
+                    <h3 data-assemble>عائلة الأم</h3>
+
+                    <p data-assemble>
+                        ذكريات وأجيال تجمعنا
+                    </p>
+
+                    <span class="card-arrow">←</span>
+
+                </a>
+
+
+                <a href="deceased.html" class="family-card deceased-card">
+
+                    <div class="card-icon">♡</div>
+
+                    <h3 data-assemble>الراحلون</h3>
+
+                    <p data-assemble>
+                        ذكرى لا تغيب عن قلوبنا
+                    </p>
+
+                    <span class="card-arrow">←</span>
+
+                </a>
+
+
+                <a href="tree.html" class="family-card tree-card">
+
+                    <div class="card-icon">⌘</div>
+
+                    <h3 data-assemble>شجرة العائلة</h3>
+
+                    <p data-assemble>
+                        حكاية الأجيال والأنساب
+                    </p>
+
+                    <span class="card-arrow">←</span>
+
+                </a>
+
+            </div>
+
+
+            <!-- المستطيل الكبير -->
+            <a href="saif.html" class="saif-card">
+
+                <div class="saif-card-content">
+
+                    <div class="saif-icon">S</div>
+
+                    <div>
+                        <h2 data-assemble>خاص بسيف</h2>
+
+                        <p data-assemble>
+                            مساحتي الشخصية وذكرياتي الخاصة
+                        </p>
+                    </div>
+
+                    <span class="saif-arrow">←</span>
+
+                </div>
+
+            </a>
+
+        </section>
+
+
+        <!-- رسالة العائلة -->
+        <section class="family-message">
+
+            <div class="message-decoration">❝</div>
+
+            <h2 data-assemble>
+                العائلة ليست مجرد أسماء
+            </h2>
+
+            <p data-assemble>
+                العائلة هي الأمان والانتماء،
+                وهي الحكاية التي نعيشها معاً
+                وتظل ذكرياتها معنا مهما مرت السنوات.
+            </p>
+
+        </section>
+
+
+        <!-- نهاية الصفحة -->
+        <footer class="site-footer">
+
+            <p data-assemble>
+                عائلتنا حكاية لا تنتهي
+            </p>
+
+            <p class="designer-name">
+                تصميم وتنفيذ SAIF
+            </p>
+
+            <p class="copyright">
+                جميع الحقوق محفوظة ©
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- ملف الحركة والبرمجة -->
+    <script src="script.js"></script>
+
+</body>
+</html>

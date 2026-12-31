@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAREEM | THE MIND MASTER</title>
+  <link rel="stylesheet" href="styling6.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#home" class="brand">KAREEM <span>MM</span></a>
+    <nav>
+      <a href="#medical">العالم الطبي</a>
+      <a href="#mystery">القضايا الغامضة</a>
+      <a href="#gallery">الذكريات</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">THE WORLD OF INTELLIGENCE</p>
+        <h1>KAREEM</h1>
+        <h2>THE MIND MASTER</h2>
+        <p class="hero-text">
+          لكل عقل حكاية، ولكل لغز حقيقة تنتظر من يكتشفها.
+          هنا تبدأ رحلة العقل والطموح.
+        </p>
+        <a href="#medical" class="main-btn">ابدأ رحلتك</a>
+      </div>
+      <div class="hero-symbol">K</div>
+      <div class="hero-bottom">INTELLIGENCE • SCIENCE • MYSTERY</div>
+    </section>
+
+    <section class="intro section">
+      <p class="eyebrow">A DIFFERENT KIND OF JOURNEY</p>
+      <h2>عقل يبحث عن الحقيقة</h2>
+      <p>
+        بين عالم الطب ودقة العلم، وبين الألغاز وأسرار التحقيق،
+        تبدأ رحلة مليئة بالتحديات والاكتشافات.
+      </p>
+    </section>
+
+    <section class="worlds section" id="medical">
+      <div class="section-heading">
+        <p class="eyebrow">WORLD 01</p>
+        <h2>MEDICAL MIND</h2>
+        <p>رحلة في عالم الأحياء والعلوم الطبية</p>
+      </div>
+
+      <div class="medical-card">
+        <div class="medical-icon">✚</div>
+        <h3>اختبر عقلك الطبي</h3>
+        <p>عشرة أسئلة علمية، من المعرفة الأساسية إلى التحديات الأصعب.</p>
+        <div class="quiz-info">
+          <span>10 أسئلة</span>
+          <span>10 درجات</span>
+          <span>مستويات متدرجة</span>
+        </div>
+        <button class="main-btn" id="startQuiz">ابدأ الاختبار الطبي</button>
+      </div>
+
+      <div class="quiz-box hidden" id="quizBox">
+        <div class="quiz-top">
+          <span id="questionNumber">السؤال 1 من 10</span>
+          <span id="score">النتيجة: 0</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <h3 id="questionText"></h3>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" class="feedback"></p>
+        <button id="nextQuestion" class="main-btn hidden">السؤال التالي</button>
+        <div id="finalResult" class="final-result hidden"></div>
+      </div>
+    </section>
+
+    <section class="worlds section mystery-section" id="mystery">
+      <div class="section-heading">
+        <p class="eyebrow">WORLD 02</p>
+        <h2>THE MYSTERY FILES</h2>
+        <p>خمس قضايا، وخمس فرص لإثبات قوة الملاحظة والاستنتاج.</p>
+      </div>
+
+      <div class="cases-grid" id="casesGrid"></div>
+
+      <div class="case-panel hidden" id="casePanel">
+        <p class="eyebrow" id="caseLevel"></p>
+        <h3 id="caseTitle"></h3>
+        <p id="caseStory"></p>
+        <div id="caseClues" class="clues"></div>
+        <h4>ما التفسير الصحيح؟</h4>
+        <div id="caseAnswers" class="answers"></div>
+        <p id="caseFeedback" class="feedback"></p>
+        <button class="main-btn hidden" id="closeCase">العودة إلى الملفات</button>
+      </div>
+    </section>
+
+    <section class="gallery-section section" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">PERSONAL MEMORIES</p>
+        <h2>KAREEM'S GALLERY</h2>
+        <p>لحظات وذكريات تستحق أن تبقى.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <img src="٢٠١٦٠٧٠٦_٠٥٤١٣٤.jpg" alt="ذكرى كريم 1">
+        <img src="kareem1.jpg" alt="ذكرى كريم 2">
+        <img src="kareem3.jpg" alt="ذكرى كريم 3">
+        <img src="kareem4.jpg" alt="ذكرى كريم 4">
+        <img src="IMG-20201202-WA0048.jpg" alt="ذكرى كريم 5">
+        <img src="٢٠١٨٠٦١٧_٢٢٤٩٤٧.jpg" alt="ذكرى كريم 6">
+      </div>
+      <p class="gallery-note">يمكن إضافة صور أخرى بسهولة من خلال تعديل قائمة الصور في ملف HTML.</p>
+    </section>
+
+<section class="brother-message" id="brother-message">
+
+  <div class="message-frame">
+
+    <p class="eyebrow">THE BOND BEYOND BLOOD</p>
+
+    <div class="heart-symbol">♥</div>
+
+    <h2>إلى أخي كريم</h2>
+
+    <h3>TO MY BROTHER, KAREEM</h3>
+
+    <div class="gold-line"></div>
+
+    <div class="message-content">
+
+      <p>
+        يمكن أنت ابن عمتي بالنسب، لكن بالنسبة لي أنت أخويا
+        بالروح والدم والتفكير.
+      </p>
+
+      <p>
+        إحنا مش مجرد اتنين اتربوا مع بعض، إحنا شاركنا أيام
+        حلوة وأيام صعبة، وضحكنا وعشنا ذكريات كتير،
+        وكل موقف بينا ساب حكاية مش ممكن أنساها.
+      </p>
+
+      <p>
+        عايزك تعرف إن مكانتك عندي مش محتاجة مناسبة عشان
+        أعبّر عنها، وإن مهما كبرنا واتغيرت الأيام،
+        هتفضل أخويا اللي أعتز بيه وأفتخر بوجوده في حياتي.
+      </p>
+
+      <p>
+        بتمنالك تحقق حلمك وتدخل كلية الطب، وتبقى الشخص
+        اللي نفسك تكونه، وتشوف كل تعبك بيتحول لنجاح.
+      </p>
+
+      <p>
+        وأيًا كان الطريق اللي هتاخده الحياة، أتمنى تفضل
+        بينا نفس المحبة والسند والذكريات.
+      </p>
+
+      <div class="special-words">
+        أنت مش مجرد قريب ليا يا كريم...
+        <br>
+        أنت أخويا، ودي حاجة أنا فخور بيها.
+      </div>
+
+      <div class="signature">
+        من أخوك
+        <strong>سيف ♥</strong>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+    <section class="ending">
+      <p class="eyebrow">THE JOURNEY CONTINUES</p>
+      <h2>العقل العظيم لا يتوقف عن الاكتشاف</h2>
+      <p>KAREEM — THE MIND MASTER</p>
+      <a href="index.html" class="main-btn">العودة إلى الرئسيه</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>صُنع بكل تقدير لكريم ✦</p>
+  </footer>
+
+  <div class="image-viewer hidden" id="imageViewer">
+    <button id="closeImage" aria-label="إغلاق">×</button>
+    <img id="largeImage" src="" alt="صورة مكبرة">
+  </div>
+
+  <script src="script6.js"></script>
+</body>
+</html>

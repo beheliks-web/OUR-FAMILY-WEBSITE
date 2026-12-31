@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>خالتي سميرة</title>
+  <link rel="stylesheet" href="samira.css">
+  <script src="samira.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="panel">
+      <div class="crown" aria-hidden="true">♛</div>
+      <h1>خالتي سميرة</h1>
+      <p class="subtitle">خالتي الطيبة الحنونة</p>
+
+      <button id="play" class="gold" type="button">
+        ▶ اسمع الرسالة
+      </button>
+      <audio id="voice" src="gradium-tts_ar_amr_FAWcF5WfZ8Y.wav" preload="metadata"></audio>
+      <button id="restart" class="small" type="button">
+        ↻ إعادة الرسالة
+      </button>
+      <p id="status" role="status"></p>
+    </section>
+
+    <section class="panel">
+      <h2>أبناء خالتي سميرة</h2>
+      <form id="gate">
+        <label for="password">اكتب الرقم السري</label>
+        <input id="password" type="password" dir="ltr" required>
+        <button class="gold" type="submit">فتح القسم</button>
+      </form>
+      <p id="error" role="status"></p>
+    </section>
+
+    <a class="back" href="index.html">الرجوع للرئيسية</a>
+  </main>
+</body>
+</html>

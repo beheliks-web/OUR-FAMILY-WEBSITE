@@ -1,0 +1,351 @@
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #090711;
+  color: #f8edda;
+  font-family: Tahoma, Arial, sans-serif;
+  text-align: center;
+}
+
+.screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at center, #39244f 0%, #171020 48%, #08070e 100%);
+}
+
+.password-card {
+  width: min(440px, 100%);
+  padding: 38px 25px;
+  border: 2px solid #c9a65e;
+  outline: 1px solid #765b34;
+  outline-offset: 7px;
+  background: linear-gradient(145deg, #21172e, #100d19);
+  box-shadow: 0 0 45px #a47bca33;
+  border-radius: 8px;
+}
+
+.mini-butterfly {
+  font-size: 65px;
+  filter: drop-shadow(0 0 15px #d7a8ff);
+}
+
+.eyebrow {
+  color: #d8b875;
+  letter-spacing: 2px;
+}
+
+h1 {
+  color: #f1d18c;
+  font-size: clamp(34px, 7vw, 65px);
+  margin: 15px 0;
+}
+
+h2 {
+  color: #e9c77e;
+  font-size: clamp(23px, 4vw, 34px);
+}
+
+p {
+  font-size: 18px;
+  line-height: 2;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 25px 0 15px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #c9a65e;
+  border-radius: 7px;
+  background: #0c0a12;
+  color: white;
+  font-size: 20px;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.password-card button {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 7px;
+  color: #21152a;
+  background: linear-gradient(100deg, #b58a48, #f3d99c);
+  font-size: 17px;
+  font-weight: bold;
+}
+
+#errorMessage {
+  color: #ff9c9c;
+  font-size: 14px;
+}
+
+/* بوابة الفراشة */
+
+.portal-content {
+  width: 100%;
+}
+
+#butterflyGate {
+  position: relative;
+  display: block;
+  width: min(580px, 95vw);
+  height: min(570px, 75vh);
+  margin: 20px auto 0;
+  border: 0;
+  background: transparent;
+}
+
+.wing {
+  position: absolute;
+  top: 5%;
+  width: 48%;
+  height: 85%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 1.5s ease, opacity 1.5s ease;
+}
+
+.wing-left {
+  left: 0;
+  transform-origin: right center;
+}
+
+.wing-right {
+  right: 0;
+  transform-origin: left center;
+}
+
+.wing-top,
+.wing-bottom {
+  flex: 1;
+  border: 3px solid #e2bd76;
+  box-shadow: inset 0 0 30px #b17ad9,
+              0 0 20px #b17ad966;
+  background:
+    radial-gradient(ellipse at center, #b88ad0, #59366f 65%, #241832);
+}
+
+.wing-top {
+  border-radius: 85% 15% 55% 45%;
+}
+
+.wing-bottom {
+  border-radius: 45% 55% 15% 85%;
+}
+
+.wing-right .wing-top {
+  border-radius: 15% 85% 45% 55%;
+}
+
+.wing-right .wing-bottom {
+  border-radius: 55% 45% 85% 15%;
+}
+
+.butterfly-body {
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  width: 13px;
+  height: 66%;
+  border-radius: 50%;
+  background: linear-gradient(#fff0c4, #c28c43);
+  box-shadow: 0 0 20px #f4d28b;
+  transform: translateX(-50%);
+}
+
+.butterfly-body::before,
+.butterfly-body::after {
+  content: "";
+  position: absolute;
+  top: -20px;
+  width: 35px;
+  height: 55px;
+  border-top: 2px solid #f2d28b;
+}
+
+.butterfly-body::before {
+  right: 0;
+  transform: rotate(35deg);
+}
+
+.butterfly-body::after {
+  left: 0;
+  transform: rotate(-35deg);
+}
+
+.gate-hint {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  color: #f3d99c;
+  font-size: 17px;
+}
+
+#butterflyGate.open .wing-left {
+  transform: translateX(-110%) rotate(-18deg);
+  opacity: 0;
+}
+
+#butterflyGate.open .wing-right {
+  transform: translateX(110%) rotate(18deg);
+  opacity: 0;
+}
+
+#butterflyGate.open .butterfly-body,
+#butterflyGate.open .gate-hint {
+  opacity: 0;
+}
+
+/* محتوى الصفحة */
+
+#mainContent {
+  max-width: 1000px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.hero {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 15px;
+  background: radial-gradient(ellipse, #39264d, transparent 75%);
+}
+
+.hero-small {
+  color: #d2bd99;
+  font-size: 16px;
+}
+
+.gold-line {
+  width: 150px;
+  height: 2px;
+  margin: 20px auto;
+  background: linear-gradient(90deg, transparent, #e6c37b, transparent);
+}
+
+.photo-section,
+.message-section,
+.prayer-section {
+  margin: 35px auto;
+  padding: 30px 20px;
+  border: 1px solid #85683d;
+  background: linear-gradient(145deg, #21182d, #100d18);
+  border-radius: 12px;
+}
+
+.photo-frame {
+  width: min(360px, 100%);
+  margin: 25px auto;
+  padding: 10px;
+  border: 7px double #d4ae66;
+  outline: 1px solid #8e6d3c;
+  outline-offset: 5px;
+  background: #100d18;
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+}
+
+.photo-caption {
+  color: #d9c397;
+}
+
+.message-section p,
+.prayer-section p {
+  max-width: 750px;
+  margin: auto;
+}
+
+.decorative-star {
+  color: #f0cf88;
+  font-size: 35px;
+}
+
+.prayer-section {
+  background: linear-gradient(145deg, #352442, #15101e);
+}
+
+footer {
+  padding: 30px 10px;
+}
+
+.navigation {
+  padding: 20px;
+}
+
+.navigation a {
+  display: inline-block;
+  padding: 13px 25px;
+  color: #1c1421;
+  background: linear-gradient(100deg, #b58a48, #f3d99c);
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.control-button {
+  position: fixed;
+  bottom: 12px;
+  left: 12px;
+  z-index: 10;
+  padding: 10px 15px;
+  color: #f3d99c;
+  background: #21172e;
+  border: 1px solid #c9a65e;
+  border-radius: 25px;
+}
+
+.no-motion *,
+.no-motion *::before,
+.no-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (max-width: 500px) {
+  .hero {
+    min-height: 320px;
+  }
+
+  .photo-section,
+  .message-section,
+  .prayer-section {
+    padding: 22px 14px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wing {
+    transition: none;
+  }
+}
